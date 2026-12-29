@@ -142,9 +142,20 @@ header.top .lede {
   color: var(--ink-2);
   margin-top: 4px;
 }
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.back-home,
 .theme {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--ui);
   font-size: 13px;
+  line-height: 1.2;
   letter-spacing: 0.06em;
   color: var(--ink-2);
   background: transparent;
@@ -153,7 +164,9 @@ header.top .lede {
   padding: 6px 13px;
   cursor: pointer;
   white-space: nowrap;
+  text-decoration: none;
 }
+.back-home:hover,
 .theme:hover { background: var(--chip); color: var(--ink); }
 
 /* timelapse video */
@@ -231,6 +244,11 @@ section.block .intro {
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
 }
 .card {
@@ -338,7 +356,7 @@ footer.bottom a:hover {
   .wrap { padding: 0 15px 44px; }
   header.top { padding: 26px 0 18px; }
   header.top .lede { font-size: 17px; }
-  .grid { grid-template-columns: 1fr; gap: 16px; }
+  .grid, .grid-2 { grid-template-columns: 1fr; gap: 16px; }
   .video-bar { padding: 11px 14px; }
   section.block { padding-top: 34px; }
 }
@@ -356,7 +374,10 @@ footer.bottom a:hover {
       <div class="eyebrow"><span class="gk">Ἑλληνίδες πόλεις</span><span>1,962 Greek cities, from 1400 BC to today</span></div>
       <h1>Greek Cities Through Time</h1>
     </div>
-    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+    <div class="top-actions">
+      <a class="back-home" href="https://iosiflazaridis.github.io/mnemosyne/">← Mnemosyne</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Dark</button>
+    </div>
     <p class="lede">A timelapse of 1,962 Greek cities, from 1400 BC to today, on the Earth seen from space in 3 min 20 sec. Greek cities as they appear (or are first recorded, at least), persist, flourish, end, or remain still.</p>
   </header>
 
@@ -476,11 +497,40 @@ footer.bottom a:hover {
         </a>
       </div>
     </section>
+
+    <section class="block" id="related">
+      <header>
+        <h2>Related</h2>
+      </header>
+
+      <div class="grid-2">
+        <a class="card" href="https://iosiflazaridis.github.io/borders-of-greece/">
+          <div class="pic"><img src="thumb/borders-of-greece.jpg" alt="The Borders of Greece, 1821 – today" width="1200" height="675" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>The Borders of Greece</h3>
+            <div class="meta">An atlas of the Greek state, 1821 – today</div>
+            <p class="blurb">An atlas of the Greek state, day by day, from 1821 to today: recognized borders, lands held, treaty awards and occupations, with sources.</p>
+            <div class="foot"><span class="go">Open →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="https://iosiflazaridis.github.io/greeks-who-taught-greek/">
+          <div class="pic"><img src="thumb/greeks-who-taught-greek.jpg" alt="The Greeks Who Taught Greek to the West, 1340s–1600" width="1200" height="630" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>The Greeks Who Taught Greek to the West, 1340s–1600</h3>
+            <div class="meta">Greek teachers, Greek books and the first editions in Latin Europe</div>
+            <p class="blurb">The Greeks who taught Greek to Latin Europe, 1340s–1600: 142 teachers, scribes and editors, 8,624 Greek manuscripts documented in the West by 1600, 52 collectors and 419 first editions, on an interactive map with the full lists. Version 0.11, work in progress.</p>
+            <div class="foot"><span class="go">Open →</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer class="bottom">
     <span>Data: the nine sets of Greek cities (Greece, Turkey, Italy, Africa, West Asia, the Black Sea, Western Europe, Southeastern Europe, Central and South Asia), with end dates researched in October 2026. Earth: NASA Blue Marble Next Generation; coastlines and relief: Natural Earth. Music: the seven-string phorminx.</span>
     <div class="flinks">
+      <a href="https://iosiflazaridis.github.io/mnemosyne/">Mnemosyne</a>
       <a href="https://www.youtube.com/watch?v=CwBaE3Q3qrA" target="_blank" rel="noopener">YouTube</a>
       <a href="https://github.com/iosiflazaridis" target="_blank" rel="noopener">GitHub</a>
     </div>
